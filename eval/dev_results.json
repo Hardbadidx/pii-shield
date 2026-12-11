@@ -1,0 +1,76 @@
+{
+ "n_texts": 280,
+ "n_values": 518,
+ "per_type": {
+  "CARD": {
+   "tp": 42,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "values": 42,
+   "fully_hidden": 42
+  },
+  "ID": {
+   "tp": 56,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "values": 56,
+   "fully_hidden": 56
+  },
+  "EMAIL": {
+   "tp": 98,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "values": 98,
+   "fully_hidden": 98
+  },
+  "PHONE": {
+   "tp": 77,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "values": 77,
+   "fully_hidden": 77
+  },
+  "NAME": {
+   "tp": 245,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "values": 245,
+   "fully_hidden": 245
+  }
+ },
+ "micro": {
+  "tp": 518,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0
+ },
+ "fully_hidden": {
+  "hidden": 518,
+  "values": 518,
+  "rate": 1.0
+ },
+ "texts_with_pii": 210,
+ "texts_with_no_leak": 210,
+ "false_redactions": 0,
+ "negative_texts": 70,
+ "negative_texts_untouched": 70,
+ "mistakes": [],
+ "fingerprint": "8a39eb2dd90086ffb586da1b5bd648dc7d847ff9981c5dc9adb1546ad52fb4a9"
+}

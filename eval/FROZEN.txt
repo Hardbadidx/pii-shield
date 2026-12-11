@@ -1,0 +1,6 @@
+Detector frozen before the held-out set was written.
+frozen_at: 2026-12-09 07:48 UTC
+files: piishield/shield.py, piishield/config.json, docs/shield.js
+sha256: 8a39eb2dd90086ffb586da1b5bd648dc7d847ff9981c5dc9adb1546ad52fb4a9
+After this point the detector files were not edited. data/pool_b.py (held-out templates and values)
+was written after this freeze and run once by eval/run_holdout.py.

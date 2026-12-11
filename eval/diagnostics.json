@@ -1,0 +1,125 @@
+{
+ "note": "Post-hoc analysis of the recorded held-out run. 'hidden' = every character redacted.",
+ "names": {
+  "capitalised, has a word from the name lists": {
+   "hidden": 67,
+   "n": 82
+  },
+  "capitalised, no word from the name lists": {
+   "hidden": 22,
+   "n": 128
+  },
+  "lower-case, has a word from the name lists": {
+   "hidden": 0,
+   "n": 8
+  },
+  "lower-case, no word from the name lists": {
+   "hidden": 0,
+   "n": 6
+  }
+ },
+ "formats": {
+  "CARD: groups split by dashes": {
+   "hidden": 4,
+   "n": 4
+  },
+  "CARD: groups split by dots": {
+   "hidden": 0,
+   "n": 4
+  },
+  "CARD: groups split by spaces": {
+   "hidden": 12,
+   "n": 12
+  },
+  "CARD: groups split by two spaces": {
+   "hidden": 0,
+   "n": 4
+  },
+  "CARD: no separators": {
+   "hidden": 4,
+   "n": 4
+  },
+  "EMAIL: ": {
+   "hidden": 70,
+   "n": 70
+  },
+  "ID: MyKad with spaces": {
+   "hidden": 2,
+   "n": 7
+  },
+  "ID: MyKad without separators": {
+   "hidden": 6,
+   "n": 7
+  },
+  "ID: SSN with spaces": {
+   "hidden": 1,
+   "n": 5
+  },
+  "ID: Singapore NRIC style": {
+   "hidden": 0,
+   "n": 5
+  },
+  "ID: letter + 7 digits": {
+   "hidden": 1,
+   "n": 4
+  },
+  "PHONE: (+60) style country code": {
+   "hidden": 0,
+   "n": 5
+  },
+  "PHONE: +country code": {
+   "hidden": 55,
+   "n": 55
+  },
+  "PHONE: 00 international prefix": {
+   "hidden": 8,
+   "n": 8
+  },
+  "PHONE: local, leading 0": {
+   "hidden": 16,
+   "n": 16
+  }
+ },
+ "groups": {
+  "chat": {
+   "hidden": 21,
+   "n": 35
+  },
+  "crm": {
+   "hidden": 23,
+   "n": 35
+  },
+  "hr": {
+   "hidden": 31,
+   "n": 63
+  },
+  "medical": {
+   "hidden": 18,
+   "n": 35
+  },
+  "multilingual": {
+   "hidden": 27,
+   "n": 42
+  },
+  "notes": {
+   "hidden": 4,
+   "n": 14
+  },
+  "signature": {
+   "hidden": 29,
+   "n": 35
+  },
+  "support": {
+   "hidden": 46,
+   "n": 63
+  },
+  "table": {
+   "hidden": 49,
+   "n": 63
+  },
+  "travel": {
+   "hidden": 20,
+   "n": 49
+  }
+ }
+}
